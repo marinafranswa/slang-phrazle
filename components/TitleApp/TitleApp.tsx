@@ -20,7 +20,7 @@ export default function TitleApp() {
 
   return (
     <>
-      <main className="py-6 flex items-center justify-center px-4">
+      <section className="flex items-center justify-center py-4 px-4">
         <div className="text-center space-y-6">
           <div className="flex justify-center items-center gap-2 md:gap-3">
             {letters.map((letter, index) => (
@@ -51,10 +51,10 @@ export default function TitleApp() {
           </div>
           <p className="text-2xl font-bold">
             امثال <span className="text-amber-600">شعبية</span>
-            مهلبية
+            
           </p>
         </div>
-      </main>
+      </section>
     </>
   );
 }
